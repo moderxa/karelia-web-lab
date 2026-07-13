@@ -1,0 +1,183 @@
+* { 
+    box-sizing: border-box; 
+    margin: 0; 
+    padding: 0; 
+}
+body { 
+    font-family: 'Montserrat', sans-serif; 
+    color: var(--text); 
+    line-height: 1.6; 
+    background: #fff;
+}
+h1, h2, h3, .logo { 
+    font-family: 'Playfair Display', serif; 
+    font-weight: 400; 
+}
+.container { 
+    max-width: 1200px; 
+    margin: 0 auto; 
+    padding: 0 20px; 
+}
+.section { 
+    padding: 60px 0; 
+}
+.header { 
+    display: flex; 
+    justify-content: space-between; 
+    align-items: center; 
+    padding: 30px 20px;
+    text-transform: uppercase; 
+    letter-spacing: 2px;
+}
+.logo { 
+    font-size: 28px; 
+    font-weight: bold; 
+    background-color: rgb(128, 153, 128);
+}
+.main { 
+    display: grid; 
+    grid-template-columns: 1fr 1.2fr; 
+    gap: 60px; 
+    padding: 80px 20px; 
+    align-items: center; 
+}
+.main h1 { 
+    font-size: 48px; 
+    line-height: 1.1; 
+    margin-bottom: 25px; 
+}
+.main img { 
+    height: 500px; 
+}
+.btnmain { 
+    margin-top: 10px;
+    padding: 15px 40px; 
+    color: black;
+    background-color: white; 
+    border: 1px solid black; 
+    cursor: pointer; 
+    font-size: 14px; 
+    text-transform: uppercase; 
+}
+.grid-4 { 
+    display: grid; 
+    grid-template-columns: repeat(4, 1fr); 
+    gap: 20px; 
+}
+.grid-4 img {
+    width: 250px;
+    height: 250px;
+}
+.grid-3 { 
+    display: grid; 
+    grid-template-columns: repeat(3, 1fr); 
+    gap: 30px; 
+}
+.grid-3 img {
+    width: 300px;
+    height: 300px;
+}
+.grid-2 { 
+    display: grid; 
+    grid-template-columns: 1fr 1fr; 
+    gap: 40px; 
+}
+.grid-2 img {
+    width: 500px;
+    height: 400px;
+}
+.grid-6 { 
+    display: grid; 
+    grid-template-columns: repeat(6, 1fr); 
+    gap: 15px; 
+    text-align: center; 
+}
+.grid-6 img 
+{
+    width: 150px;
+    height: 150px;
+}
+.sct-title { 
+    text-align: center; 
+    margin-bottom: 40px; 
+    font-size: 14px; 
+    text-transform: uppercase; 
+    letter-spacing: 2px; 
+    color: #888; 
+}
+.btncent1 { 
+    text-align: center; 
+    margin-top: 40px; 
+}
+.btncent2 { 
+    padding: 10px 30px; 
+    border: 1px solid black; 
+    background: none; 
+    cursor: pointer; 
+}
+.legacysect { 
+    padding: 100px 0; 
+    margin: 60px 0; 
+}
+.legacy { 
+    display: grid; 
+    grid-template-columns: 1fr 1fr; 
+    gap: 80px; 
+    align-items: center; 
+}
+.legacycont h2 { 
+    font-size: 42px; 
+    margin-bottom: 20px; 
+}
+.leg {
+    width: 600px;
+    height: 400px;
+}
+.iconsgrid { 
+    text-align: center; 
+    padding: 40px 0; 
+    border-top: 1px solid #eee; }
+.icon img { 
+    width: 50px;
+    height: 50px;
+}
+.footer { 
+    background: #fff; 
+    border-top: 1px solid #eee; 
+    padding: 80px 0 40px; 
+    margin-top: 100px; 
+}
+.footerg { 
+    display: grid; 
+    grid-template-columns: repeat(4, 1fr); 
+    gap: 40px; 
+}
+.f h4 { 
+    font-size: 12px; 
+    text-transform: uppercase; 
+    margin-bottom: 20px; 
+    letter-spacing: 1px; 
+}
+.f ul { 
+    list-style: none; 
+}
+.f li { 
+    font-size: 14px; 
+    color: #666; 
+    margin-bottom: 10px; 
+}
+.subscribe input { 
+    width: 100%; padding: 10px; 
+    border: 1px solid #ddd; 
+    outline: none; 
+}
+.logo2 { 
+    text-align: center; 
+    margin-top: 60px; 
+    font-size: 40px; color: #eee; 
+    letter-spacing: 10px; 
+}
+
+.footer {
+    margin-top: 0px;
+}
